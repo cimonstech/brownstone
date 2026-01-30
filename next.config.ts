@@ -8,10 +8,13 @@ const nextConfig: NextConfig = {
         hostname: "lh3.googleusercontent.com",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "files.agrotalenthub.com",
+        pathname: "/**",
+      },
     ],
   },
-  // Skip ESLint during build to avoid worker/kill issues on Windows; run `npm run lint` separately
-  eslint: { ignoreDuringBuilds: true },
   // Reduce webpack worker usage to avoid EPERM on kill (Windows)
   experimental: {
     webpackMemoryOptimizations: true,
