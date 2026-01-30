@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+}
+
+.serif-heading {
+  font-family: Georgia, serif;
+}
+
+.sora {
+  font-family: var(--font-sora), "Sora", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
